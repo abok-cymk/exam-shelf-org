@@ -1,0 +1,4 @@
+@import "tailwindcss";
+@theme { --font-sans: "Figtree Variable", system-ui, sans-serif; }
+body { background:#fff; color:#202124; }
+:focus-visible { outline:3px solid #1a73e8; outline-offset:2px; }
