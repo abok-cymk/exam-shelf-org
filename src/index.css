@@ -2,3 +2,4 @@
 @theme { --font-sans: "Figtree Variable", system-ui, sans-serif; }
 body { background:#fff; color:#202124; }
 :focus-visible { outline:3px solid #1a73e8; outline-offset:2px; }
+@media (prefers-reduced-motion: reduce) { ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; } }

@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { supabase } from './supabase'
+import { supabase } from '../../lib/supabase'
 
 declare global { interface Window { google?: any } }
 const clientId = import.meta.env.VITE_GOOGLE_CLIENT_ID
